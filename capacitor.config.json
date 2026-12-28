@@ -1,0 +1,9 @@
+{
+  "appId": "com.animestream.app",
+  "appName": "AnimeStream",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
